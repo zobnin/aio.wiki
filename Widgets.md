@@ -1,4 +1,4 @@
-* [Alarm](alarm.md)
+* [[Alarm|alarm.md]]
 * [My apps](appbox.md)
 * [Apps list](applist.md)
 * [Frequent apps](apps.md)
