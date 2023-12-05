@@ -1,6 +1,8 @@
 # Alarm
 
-Alarm widget. Shows the time of the next alarm.
+Alarm widget. Displays the time of the next alarm.
 
-*Widget refresh time*: return to the home screen.
+*Note. Due to the way Android works, the alarm clock widget can also show the time of reminders and calendar events. This is especially noticeable on Samsung devices.*
+
+*Widget refresh interval*: return to the home screen.
 

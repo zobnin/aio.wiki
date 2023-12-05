@@ -1,14 +1,16 @@
 # Calendar
 
-A calendar that shows information from the system calendar. In the settings, you can select the calendars for which you want to show events, as well as the types of events.
+A calendar that presents information from the system calendar. In the settings, you can choose the calendars for which you want to display events and specify the types of events.
 
-Note that the option toggling the interval switches the display of events not to 7 or 30 days ahead in the case of selecting a week or month, but exactly the events of the current week and month. All other events will be grayed out.
+Please note that toggling the interval option does not switch the display to events 7 or 30 days ahead when selecting a week or month. Instead, it precisely shows events for the current week and month, with all other events appearing grayed out.
 
-Also by default widget shows birthdays directly from your contacts. Because some phones include birthdays in their calendar events, this can result in duplicate birthdays in the widget. In this case, disable the option to show birthdays.
+By default, the widget displays birthdays directly from your contacts. However, because some phones include birthdays in their calendar events, this may lead to duplicate birthdays in the widget. In such cases, disable the option to show birthdays.
 
-To change the number of events displayed by the calendar, swipe the widget to the right and press the "up" and "down" buttons.
+When minimized, the widget indicates additional today's events with a dot in the header if there are more events beyond the one currently shown.
 
-If you want the widget to display events from some of your application, such as Outlook Calendar, make sure that you have synchronization of this calendar enabled in your phone's account settings.
+To adjust the number of events displayed by the calendar, swipe the widget to the right and use the 'up' and 'down' buttons.
 
-*Widget refresh time*: return to the home screen.
+If you wish to view events from specific applications, like Outlook Calendar, ensure that synchronization for this calendar is enabled in your phone's account settings or calendar app settings.
+
+*Widget refresh interval*: return to the home screen.
 
