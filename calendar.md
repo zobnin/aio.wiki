@@ -1,5 +1,3 @@
-# Calendar
-
 A calendar that presents information from the system calendar. In the settings, you can choose the calendars for which you want to display events and specify the types of events.
 
 Please note that toggling the interval option does not switch the display to events 7 or 30 days ahead when selecting a week or month. Instead, it precisely shows events for the current week and month, with all other events appearing grayed out.
@@ -12,5 +10,5 @@ To adjust the number of events displayed by the calendar, swipe the widget to th
 
 If you wish to view events from specific applications, like Outlook Calendar, ensure that synchronization for this calendar is enabled in your phone's account settings or calendar app settings.
 
-*Widget refresh interval*: return to the home screen.
+*Widget refresh interval: return to the home screen.*
 

@@ -1,5 +1,3 @@
-# Notifications
-
 The 'Notifications' widget shows the system notifications. The widget requires access to notifications and hides when there are no notifications.
 
 By default, the widget is folded, so all notifications from one app will be 'stacked' into a single notification. Swiping away this notification will dismiss it along with all other notifications. Tapping on the header or the top-right corner of the widget (if headers are disabled) expands the widget to view all notifications. If there are three or more notifications, a 'Clear' button will appear at the bottom for quickly dismissing all notifications.
@@ -8,5 +6,5 @@ When you tap on a notification, it will open in the respective app. Long-pressin
 
 *Keep in mind: If a notification was shown in the 'Notifications' widget, it won't show up in the 'Conversations' widget.*
 
-*Widget refresh interval*: notifications added or removed.
+*Widget refresh interval: notifications added or removed.*
 

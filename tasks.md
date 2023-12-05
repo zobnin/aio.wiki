@@ -1,5 +1,3 @@
-# Tasks
-
 Task widget. Allows you to add tasks to the screen with specified deadlines. Tasks are automatically sorted by urgency, and an hour before the deadline, the task's color starts changing to red (not in all themes).
 
 The task deadline is specified as a date and time, and the date and time buttons can not only be pressed but also swiped. Any task can be marked as high-priority using the corresponding checkbox. In this case, on the day the task is due, a system notification will appear. Completed tasks will be crossed out, moved to the end of the list, and then deleted after one day (adjustable in the settings).
@@ -14,5 +12,5 @@ When cloud synchronization is enabled, all your tasks and notes will be synchron
 
 *Hint: You can open the new task adding window not only through the widget but also by assigning the "Add task" action to a gesture or button in AIO Settings - Actions.*
 
-*Widget refresh interval*: no automatic updates.
+*Widget refresh interval: no automatic updates.*
 

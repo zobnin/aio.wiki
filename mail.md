@@ -1,5 +1,3 @@
-# Mailbox
-
 Mail widget. Can display emails from Gmail, Yandex, Outlook (excluding corporate) mailboxes, and any other mailboxes that support IMAP connections.
 
 Clicking on an email opens the mail viewing window. By default, the window displays the HTML-formatted email and attached images. You can customize the buttons in the window through the settings. A long press on an email reveals additional actions. Click on the header of the email preview window to access more information about the email.
@@ -10,5 +8,5 @@ The widget shows only unread emails from the INBOX folder. However, for Gmail, t
 
 This widget can be cloned (create additional widgets) by swiping to the right and pressing the "copy" button.
 
-*Widget refresh interval*: immediately + every half hour.
+*Widget refresh interval: immediately + every half hour.*
 
