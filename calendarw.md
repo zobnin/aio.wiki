@@ -4,4 +4,4 @@ There are two types of events: events from the system calendar and tasks added i
 
 In addition to events, the widget also shows the weather for the selected day. Weekends and holidays are highlighted with the accent color of the current theme.
 
-*Widget refresh interval: return to the home screen.*
+*Widget refresh interval: when returning to the home screen.*

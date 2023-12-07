@@ -6,5 +6,4 @@ The widget can display applications in two modes: 'icon + name' and 'button with
 
 'Apps List' does not support folders. To group apps, you can create additional 'Apps List' widgets and give them different names. To do this, swipe the widget to the right and then press the 'copy' button.
 
-*Widget refresh interval: return to the home screen.*
-
+*Widget refresh interval: when returning to the home screen.*
