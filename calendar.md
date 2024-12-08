@@ -10,5 +10,7 @@ To adjust the number of events displayed by the calendar, swipe the widget to th
 
 If you wish to view events from specific applications, like Outlook Calendar, ensure that synchronization for this calendar is enabled in your phone's account settings or calendar app settings.
 
+This widget supports expanded mode, activated by tapping the right edge of the widget. In this mode, the widget size increases to 15 rows and enables timestamps.
+
 *Widget refresh interval: when returning to the home screen.*
 

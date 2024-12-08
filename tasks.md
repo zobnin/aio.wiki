@@ -6,6 +6,8 @@ For the sake of simplicity, the widget does not support recurring tasks. Instead
 
 By default, when tasks are displayed on the screen, the widget shortens their text and combines several lines into one. Using the settings, you can select the truncation method by characters or by the first line.
 
+In folded mode, the widget only shows the nearest task. However, you can add up to three icons of any tasks to this mode by checking the "Pinned" checkbox in the task editing window. The icon will be generated based on the task text by AI.
+
 The widget's editing window allows you to change the color of your notes and also enables you to highlight headings with the # sign. Place this symbol in front of the line, and it will be underlined on the desktop and cannot be deleted in list display mode.
 
 When cloud synchronization is enabled, all your tasks and notes will be synchronized across all devices where AIO Launcher with cloud synchronization is installed.
